@@ -2,7 +2,9 @@ This project is my investigation on algorithm to find similar documents to the p
 
 ### Approach #1
 
-[character shingles](character-shingles) > min hash signature > locality sensitive hashing
+[character shingles](character-shingles) 
+         v   
+min hash signature > locality sensitive hashing
 
 
 Materials:
