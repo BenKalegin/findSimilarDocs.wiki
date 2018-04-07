@@ -1,0 +1,1 @@
+To minimize the space, we can hash shingles. Most popular has size is 4 bytes.
